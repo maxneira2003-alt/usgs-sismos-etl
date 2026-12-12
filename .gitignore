@@ -226,8 +226,14 @@ __marimo__/
 .venv/
 data/raw/*
 data/processed/*
+data/exports/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/exports/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+reports/reporte_sismos.md
+reports/reporte_sismos.html
 *.db
 *.sqlite
 *.sqlite3
